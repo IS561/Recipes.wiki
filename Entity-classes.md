@@ -5,6 +5,9 @@
     * A description of that abstract procedure?
     * For example, if I translate the English description of the chicken soup recipe into Esperanto, is it
       the same recipe or a different recipe? Yes, if it's a procedure, no if it's a description.
+#### Recipe attributes
+* Yield (What is the codomain of "yield"? Maybe "quantity?"
+* Total time
 
 ### Ingredient
 * Example: "1 bay leaf"
