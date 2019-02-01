@@ -7,6 +7,7 @@
 - Step
 - Source
 - Qualifying property
+- Tool
 
 ## Relationships
 - Requires
