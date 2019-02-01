@@ -42,3 +42,12 @@
 * Codomain: Step
 * Arity: 2
 * Cardinality 1-many
+
+### Equal magnitude
+* Scope note: equivalence relationship obtaining between quantities of equal magnitude
+* Example: 1 US teaspoon equals 4.92892 ml
+* Domain: Quantity
+* Codomain: Quantity
+* Arity: 2
+* Cardinality: many-many
+
