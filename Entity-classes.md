@@ -56,3 +56,7 @@ Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on 
 #### Attributes of a source
 * Content (text)
 * Notation (text)
+
+### Tool
+* A physical object that participates in a step or causes a qualifying property to obtain.
+* Examples: saucepan, paring knife, grater
