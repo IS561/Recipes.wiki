@@ -33,3 +33,6 @@
 * A description of a part of a repeatable process.
 #### Example of a step
 Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on LOW 6 hours or until chicken and vegetables are tender and chicken separates from bone.
+#### Attributes of a step
+* First in sequence (codomain: Boolean)
+* Required (codomain: Boolean)
