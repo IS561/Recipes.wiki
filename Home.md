@@ -5,6 +5,7 @@
 - Quantity
 - Food substance
 - Step
+- Source
 ## Relationships
 - Requires
 - Includes
@@ -13,3 +14,4 @@
 - Directly follows
 - Has substep
 - Equal magnitude
+- Has source
