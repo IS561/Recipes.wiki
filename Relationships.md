@@ -51,6 +51,10 @@
 * Arity: 2
 * Cardinality: many-many
 
+### Greater than or equal magnitude
+* Scope note: relationship obtaining between commensurable quantities where one has a greater or equal magnitude. These are quantities, not amounts of a particular substance, so participants must be commensurable even if the measurement units are different. 
+* Examples: "Five cups is greater than or equal to one teaspoon." But not "2 pounds of salt is greater than or equal to 2 teaspoons of salt."
+
 ### Has source
 * An attribution of the source of some recipe or other information.
 * Domain: Recipe (may need a superclass later)
