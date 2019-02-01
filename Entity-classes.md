@@ -18,11 +18,15 @@
 
 ### Quantity
 * A number with an optional unit of measurement, for example "2" or "2 teaspoons"
+* Units of measurement are essential to the identity of what we'll call a quantity, so that "1 teaspoon" is a different quantity than "4.92892 cc" even though they are the same magnitude. So quantities are descriptions of magnitudes.
+#### Quantity attributes
+* Discrete vs. continuous
 
 ### Substance
 * A type of food or edible material that forms an ingredient
 * Example: potato, salt, cornstarch, chicken broth
 
 ### Step
+* A description of a part of a repeatable process.
 #### Example of a step
 Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on LOW 6 hours or until chicken and vegetables are tender and chicken separates from bone.
