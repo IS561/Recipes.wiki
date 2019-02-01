@@ -42,3 +42,9 @@ Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on 
 #### Attributes of a step
 * First in sequence (codomain: truth value)
 * Required (codomain: truth value)
+
+### Source
+* A bibliographic description of an information resource
+#### Attributes of a source
+* Content (text)
+* Notation (text)
