@@ -1,4 +1,4 @@
-# Terms proposed so far: 14
+# Terms proposed so far: 15
 ## Entity classes
 - Recipe
 - Ingredient
@@ -6,6 +6,8 @@
 - Food substance
 - Step
 - Source
+- Qualifying property
+
 ## Relationships
 - Requires
 - Includes
