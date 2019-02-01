@@ -17,6 +17,8 @@
 - Directly follows
 - Has substep
 - Equal magnitude
-- Greater than or equal magnitude
+- Equal or greater magnitude
+- Equal or greater amount
 - Has source
 - Uses tool
+- Realizes property
