@@ -7,7 +7,8 @@
       the same recipe or a different recipe? Yes, if it's a procedure, no if it's a description.
 #### Recipe attributes
 * Yield (What is the codomain of "yield"? Maybe "quantity?"
-* Total time
+* Total time (temporal extent)
+* Title (Text)
 
 ### Ingredient
 * Example: "1 bay leaf"
@@ -18,6 +19,7 @@
 #### Ingredient attributes
 * Qualifying property (codomain: property; examples: "chopped," "sautéd  to clear"
 * Optional vs. Required
+* Description (Text)
 
 ### Quantity
 * A number with an optional unit of measurement, for example "2" or "2 teaspoons"
@@ -28,11 +30,13 @@
 ### Food Substance
 * A type of food or edible material that forms an ingredient
 * Example: potato, salt, cornstarch, chicken broth
+#### Food substance attributes
+* Description (text)
 
 ### Step
 * A description of a part of a repeatable process.
 #### Example of a step
 Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on LOW 6 hours or until chicken and vegetables are tender and chicken separates from bone.
 #### Attributes of a step
-* First in sequence (codomain: Boolean)
-* Required (codomain: Boolean)
+* First in sequence (codomain: truth value)
+* Required (codomain: truth value)
