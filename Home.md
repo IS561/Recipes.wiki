@@ -19,3 +19,4 @@
 - Equal magnitude
 - Greater than or equal magnitude
 - Has source
+- Uses tool
