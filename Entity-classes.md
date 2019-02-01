@@ -22,7 +22,7 @@
 #### Quantity attributes
 * Discrete vs. continuous
 
-### Substance
+### Food Substance
 * A type of food or edible material that forms an ingredient
 * Example: potato, salt, cornstarch, chicken broth
 
