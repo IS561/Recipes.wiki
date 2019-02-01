@@ -6,7 +6,9 @@
     * For example, if I translate the English description of the chicken soup recipe into Esperanto, is it
       the same recipe or a different recipe? Yes, if it's a procedure, no if it's a description.
 #### Recipe attributes
-* Yield (What is the codomain of "yield"? Maybe "quantity?"
+* Yield (Codomain: Quantity).
+* Number of servings (codomain: number)
+* Serving size (Codomain: quantity)
 * Total time (temporal extent)
 * Title (Text)
 
@@ -28,7 +30,7 @@
 * Discrete vs. continuous
 
 ### Food Substance
-* A type of food or edible material that forms an ingredient
+* A type of food or edible material that forms an ingredient or completed recipe
 * Example: potato, salt, cornstarch, chicken broth
 #### Food substance attributes
 * Description (text)
