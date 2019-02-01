@@ -15,6 +15,8 @@
 * What if "1 bay leaf" appears in more than one recipe. Is that the same ingredient or a different ingredient?
 * Seems to include a quantity or amount
 * Actually seems to be a class of things: each single bay leaf, for example.
+#### Ingredient attributes
+* Qualifying property (codomain: property; examples: "chopped," "sautéd  to clear"
 
 ### Quantity
 * A number with an optional unit of measurement, for example "2" or "2 teaspoons"
