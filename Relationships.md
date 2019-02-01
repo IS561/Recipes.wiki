@@ -51,9 +51,21 @@
 * Arity: 2
 * Cardinality: many-many
 
-### Greater than or equal magnitude
+### Equal or greater magnitude
 * Scope note: relationship obtaining between commensurable quantities where one has a greater or equal magnitude. These are quantities, not amounts of a particular substance, so participants must be commensurable even if the measurement units are different. 
 * Examples: "Five cups is greater than or equal to one teaspoon." But not "2 pounds of salt is greater than or equal to 2 teaspoons of salt."
+* Domain: Quantity
+* Codomain: Quantity
+* Arity: 2
+* Cardinality: many-many
+
+### Equal or greater amount
+* Scope note: an asymmetric relationship between ingredients constituted of the same substance, without the requirement for commensurable quantities or magnitudes
+* Examples: "2 pounds of salt is an equal or greater amount than 2 teaspoons of salt," but not "Five cups is an equal or greater amount than 2 teaspoons."
+* Domain: Ingredient
+* Codomain: Ingredient
+* Arity: 2
+* Cardinality: many-many
 
 ### Has source
 * An attribution of the source of some recipe or other information.
@@ -66,5 +78,13 @@
 * The relationship that obtains between a step in a recipe and a tool
 * Domain: Step
 * Codomain: Tool
+* Arity: 2
+* Cardinality: many-many
+
+### Realizes property
+* An instrumental relationship obtaining between a tool and a qualifying property realized through the use of the tool.
+* Example: a grater is used for grating, and can cause something to be grated.
+* Domain: Tool
+* Codomain: Qualifying property
 * Arity: 2
 * Cardinality: many-many
