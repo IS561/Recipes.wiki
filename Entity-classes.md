@@ -17,6 +17,7 @@
 * Actually seems to be a class of things: each single bay leaf, for example.
 #### Ingredient attributes
 * Qualifying property (codomain: property; examples: "chopped," "sautéd  to clear"
+* Optional vs. Required
 
 ### Quantity
 * A number with an optional unit of measurement, for example "2" or "2 teaspoons"
