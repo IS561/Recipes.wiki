@@ -19,7 +19,6 @@
 * Seems to include a quantity or amount
 * Actually seems to be a class of things: each single bay leaf, for example.
 #### Ingredient attributes
-* Qualifying property (codomain: property; examples: "chopped," "sautéd  to clear"
 * Optional vs. Required
 * Description (Text)
 
