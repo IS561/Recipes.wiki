@@ -51,3 +51,9 @@
 * Arity: 2
 * Cardinality: many-many
 
+### Has source
+* An attribution of the source of some recipe or other information.
+* Domain: Recipe (may need a superclass later)
+* Codomain: Source
+* Arity: 2
+* Cardinality: many-many
