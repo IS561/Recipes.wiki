@@ -61,3 +61,10 @@
 * Codomain: Source
 * Arity: 2
 * Cardinality: many-many
+
+### Uses tool
+* The relationship that obtains between a step in a recipe and a tool
+* Domain: Step
+* Codomain: Tool
+* Arity: 2
+* Cardinality: many-many
