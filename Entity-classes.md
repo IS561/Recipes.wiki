@@ -12,6 +12,15 @@
 * Total time (temporal extent)
 * Title (Text)
 
+
+### Qualifying property 
+* A property required for a quantity of a food substance in order to qualify for an ingredient
+* Examples: "chopped," "sifted fine," "sautéd  to clear"
+* Remark: Any ingredient may have more than one of these, so the only way this works as an attribute is conjunctively.
+#### Attributes of a qualifying property
+* Extrinsic (codomain: truth value; example "diced" as opposed to intrinsic "fresh")
+
+
 ### Ingredient
 * Example: "1 bay leaf"
 * That "1 bay leaf" is not really a physical thing.
