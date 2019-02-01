@@ -1,1 +1,14 @@
-Welcome to the Recipes wiki!
+# Terms proposed so far: 11
+## Entity classes
+- Recipe
+- Ingredient
+- Quantity
+- Food substance
+- Step
+## Relationships
+- Requires
+- Includes
+- Has quantity
+- Has constituent
+- Directly follows
+- Has substep
