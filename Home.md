@@ -1,4 +1,4 @@
-# Terms proposed so far: 11
+# Terms proposed so far: 12
 ## Entity classes
 - Recipe
 - Ingredient
@@ -12,3 +12,4 @@
 - Has constituent
 - Directly follows
 - Has substep
+- Equal magnitude
