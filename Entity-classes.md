@@ -13,3 +13,16 @@
 * Example: "1 bay leaf"
 * That "1 bay leaf" is not really a physical thing.
 * What if "1 bay leaf" appears in more than one recipe. Is that the same ingredient or a different ingredient?
+* Seems to include a quantity or amount
+* Actually seems to be a class of things: each single bay leaf, for example.
+
+### Quantity
+* A number with an optional unit of measurement, for example "2" or "2 teaspoons"
+
+### Substance
+* A type of food or edible material that forms an ingredient
+* Example: potato, salt, cornstarch, chicken broth
+
+### Step
+#### Example of a step
+Place chicken and next 11 ingredients in a 6-qt. slow cooker. Cover and cook on LOW 6 hours or until chicken and vegetables are tender and chicken separates from bone.
