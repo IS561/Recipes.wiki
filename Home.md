@@ -1,4 +1,4 @@
-# Terms proposed so far: 17
+# Terms proposed so far: 20
 ## Entity classes
 - Recipe
 - Ingredient
