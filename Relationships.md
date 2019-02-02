@@ -1,47 +1,47 @@
 ### Requires
+* Scope note: participation of an ingredient in a recipe.
 * Domain: Recipe
 * Codomain: Ingredient
 * Arity: 2 (binary relationship)
-* Cardinality: 1-to-many or many-to-many?
-    * Consider recording the nutritional content of an ingredient
-    * It will be easier to keep consistent if each "ingredient" is characterized once.
-    * Assuming the nutritional details are consistent across recipes.
-    * In that case, many-to-many is more appropriate
+* Cardinality: many-to-many
+* Remarks: Consider recording the nutritional content of an ingredient; it will be easier to keep consistent if each "ingredient" is characterized once. Assuming the nutritional details are consistent across recipes, many-to-many is the more appropriate cardinality.
 
 ### Includes
+* Scope note: participation of a step in a recipe.
 * Domain: Recipe
 * Codomain: Step
 * Arity: 2
 * Cardinality: many-to-many
-    * Some steps will recur in many recipes.
+* Remarks: Some steps will recur in many recipes.
 
 ### Has Quantity
 * Scope note: The amount of a substance constituting an ingredient.
 * Domain: Ingredient
 * Codomain: Quantity
 * Arity: 2
-* Cardinality: many-1
+* Cardinality: many-to-1
 
 ### Has Constituent
 * Scope note: the food substance constituting the ingredient
 * Domain: Ingredient
 * Codomain: Food substance
 * Arity: 2
-* Cardinality: many-1
+* Cardinality: many-to-1
 
 ### Directly follows
 * Scope note: a temporal relationship between a step and the step that immediately follows it
 * Domain: Step
 * Codomain: Step
 * Arity: 2
-* Cardinality: 1-1
+* Cardinality: 1-to-1
 
 ### Has Substep
-* Scope note: A functional feature of an activity (per Winston, Chaffin, and Herrmann, 1987)
+* Scope note: An ordered, functional feature of an activity. A piece of a larger step.
 * Domain: Step
 * Codomain: Step
 * Arity: 2
-* Cardinality 1-many
+* Cardinality 1-to-many
+* Remarks: Some recipe steps are themselves sequences of smaller steps. In the meronymic classification of Winston, Chaffin, and Herrmann (1987) this is an "activity/feature" relationship.
 
 ### Equal magnitude
 * Scope note: equivalence relationship obtaining between quantities of equal magnitude
