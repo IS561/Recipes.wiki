@@ -45,46 +45,48 @@
 
 ### Equal magnitude
 * Scope note: equivalence relationship obtaining between quantities of equal magnitude
-* Example: 1 US teaspoon equals 4.92892 ml
 * Domain: Quantity
 * Codomain: Quantity
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
+* Remarks: For example, 1 US teaspoon equals 4.92892 ml.
 
 ### Equal or greater magnitude
-* Scope note: relationship obtaining between commensurable quantities where one has a greater or equal magnitude. These are quantities, not amounts of a particular substance, so participants must be commensurable even if the measurement units are different. 
-* Examples: "Five cups is greater than or equal to one teaspoon." But not "2 pounds of salt is greater than or equal to 2 teaspoons of salt."
+* Scope note: relationship obtaining between commensurable quantities where one has a greater or equal magnitude. 
 * Domain: Quantity
 * Codomain: Quantity
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
+* Remarks: Domain and codomain are quantity, not amounts of a particular substance, so participants must be commensurable even if the measurement units are different. For example, "five cups is greater than or equal to one teaspoon." But not "2 pounds of salt is greater than or equal to 2 teaspoons of salt."
 
 ### Equal or greater amount
-* Scope note: an asymmetric relationship between ingredients constituted of the same substance, without the requirement for commensurable quantities or magnitudes
-* Examples: "2 pounds of salt is an equal or greater amount than 2 teaspoons of salt," but not "Five cups is an equal or greater amount than 2 teaspoons."
+* Scope note: an asymmetric relationship between ingredients constituted of the same substance, without the requirement for commensurable quantities or magnitudes.
 * Domain: Ingredient
 * Codomain: Ingredient
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
+* Remarks: Domain and codomain are ingredient, not quantity. For example, "2 pounds of salt is an equal or greater amount than 2 teaspoons of salt," but not "Five cups is an equal or greater amount than 2 teaspoons."
 
 ### Has source
-* An attribution of the source of some recipe or other information.
-* Domain: Recipe (may need a superclass later)
+* Scope note: An attribution of the source of some recipe or other information.
+* Domain: Recipe
 * Codomain: Source
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
+* Remarks: More properly, the domain should be a superclass like "information resource," but we're not including upper level classes in this list.
 
 ### Uses tool
-* The relationship that obtains between a step in a recipe and a tool
+* Scope note: The relationship obtaining between a step in a recipe and a tool employed during that step.
 * Domain: Step
 * Codomain: Tool
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
 
 ### Realizes property
-* An instrumental relationship obtaining between a tool and a qualifying property realized through the use of the tool.
-* Example: a grater is used for grating, and can cause something to be grated.
+* Scope note: An instrumental relationship obtaining between a tool and a qualifying property realized through the use of the tool.
 * Domain: Tool
 * Codomain: Qualifying property
 * Arity: 2
-* Cardinality: many-many
+* Cardinality: many-to-many
+* Remarks: For example, a grater is used for grating, and can cause something to be grated.
+
