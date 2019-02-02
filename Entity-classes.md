@@ -1,16 +1,14 @@
+## All entities are understood to have titles and and descriptions expressed in text.
+
 ### Recipe
-* The major focus of a recipe record is, of course the recipe.
-* What kind of thing is a recipe?
-    * An abstract procedure, or sequence of steps?
-    * A description of that abstract procedure?
-    * For example, if I translate the English description of the chicken soup recipe into Esperanto, is it
-      the same recipe or a different recipe? Yes, if it's a procedure, no if it's a description.
+* A step-wise procedure for producing a quantity of food from a group of ingredients.
 #### Recipe attributes
-* Yield (Codomain: Quantity).
-* Number of servings (codomain: number)
-* Serving size (Codomain: quantity)
+* Yield (Quantity).
+* Number of servings (number)
+* Serving size (quantity)
 * Total time (temporal extent)
-* Title (Text)
+* Language
+
 
 
 ### Qualifying property 
@@ -18,7 +16,8 @@
 * Examples: "chopped," "sifted fine," "sautéd  to clear"
 * Remark: Any ingredient may have more than one of these, so the only way this works as an attribute is conjunctively.
 #### Attributes of a qualifying property
-* Extrinsic (codomain: truth value; example "diced" as opposed to intrinsic "fresh")
+* Prerequisite (truth value). A prerequisite property is expected to obtain prior to the first step of the recipe through action by the cook (chopping, defrosting, etc.)
+* Requirement (truth value). A requirement property distinguishes suitable from unsuitable food substances (fresh lemon juice as compared to bottled, kosher salt as compared to ordinary).
 
 
 ### Ingredient
@@ -28,8 +27,8 @@
 * Seems to include a quantity or amount
 * Actually seems to be a class of things: each single bay leaf, for example.
 #### Ingredient attributes
-* Optional vs. Required
-* Description (Text)
+* Optional (truth value).
+
 
 ### Quantity
 * A number with an optional unit of measurement, for example "2" or "2 teaspoons"
